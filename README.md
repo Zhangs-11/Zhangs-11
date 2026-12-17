@@ -4,7 +4,7 @@
   <a href="https://kakarotlab.pages.dev/works/"><strong>作品 Demos</strong></a> &nbsp; · &nbsp; <a href="https://kakarotlab.pages.dev/labs/"><strong>实验 Labs</strong></a> &nbsp; · &nbsp; <a href="https://kakarotlab.pages.dev/blog/"><strong>笔记 Notes</strong></a>
 </p>
 
-I'm **张硕 (Kakarot)**. I build AI agents and write about them in Chinese at **卡卡罗特学AI**.
+I'm **Kakarot**. I build AI agents and write about them in Chinese at **卡卡罗特学AI**.
 
 Yesterday’s prompt is still sitting in a terminal somewhere. Which one? That question is why I built a menu bar app for Codex and Claude Code.
 
@@ -63,6 +63,6 @@ I graduated in 2026 from a non-elite university and joined a major tech company 
 <details>
 <summary><strong>加我微信 · Personal WeChat</strong></summary>
 
-<img src="./assets/wechat-qr.jpg" width="210" alt="张硕的个人微信二维码" />
+<img src="./assets/wechat-qr.jpg" width="210" alt="Kakarot 的个人微信二维码" />
 
 </details>
