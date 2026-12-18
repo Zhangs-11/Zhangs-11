@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="36" viewBox="0 0 80 36" role="img" aria-label="掘金">
+  <rect x="0.75" y="0.75" width="78.5" height="34.5" rx="9" fill="#1E80FF" stroke="#1E80FF" stroke-width="1.5"/>
+  <g transform="translate(10, 6)">
+    <path d="M12 4.2L15.4 7L12 9.8L8.6 7Z" fill="#FFFFFF"/><path d="M5.4 10.6L12 15.8L18.6 10.6L16.7 9.1L12 12.8L7.3 9.1Z" fill="#FFFFFF"/><path d="M3.4 14.3L12 21L20.6 14.3L18.7 12.8L12 18L5.3 12.8Z" fill="#FFFFFF"/>
+  </g>
+  <text x="41" y="22.8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">掘金</text>
+</svg>
