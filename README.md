@@ -1,15 +1,13 @@
 <p align="center">
-  <a href="https://kakarotlab.pages.dev/"><img src="./assets/kakarot-lab.webp" width="100%" alt="Kakarot · AI Agent Developer. Visit my workshop." /></a>
+  <a href="https://kakarotlab.pages.dev/"><img src="https://kakarotlab.pages.dev/assets/profile/kakarot-lab.webp" width="100%" alt="Kakarot · AI Agent Developer. Visit my workshop." /></a>
 </p>
 
 <p align="center">
-  <a href="https://kakarotlab.pages.dev/works/"><img src="./assets/nav/nav-works.svg" height="36" alt="作品 Demos" /></a>
-  &nbsp;
-  <a href="https://kakarotlab.pages.dev/labs/"><img src="./assets/nav/nav-labs.svg" height="36" alt="交互实验 Labs" /></a>
-  &nbsp;
-  <a href="https://kakarotlab.pages.dev/blog/"><img src="./assets/nav/nav-notes.svg" height="36" alt="技术笔记 Notes" /></a>
-  &nbsp;
-  <a href="https://kakarotlab.pages.dev/daily/"><img src="./assets/nav/nav-daily.svg" height="36" alt="AI 每日简报" /></a>
+  <a href="https://kakarotlab.pages.dev/"><strong>Kakarot Lab</strong></a> ·
+  <a href="https://kakarotlab.pages.dev/works/"><strong>作品</strong></a> ·
+  <a href="https://kakarotlab.pages.dev/labs/"><strong>实验室</strong></a> ·
+  <a href="https://kakarotlab.pages.dev/blog/"><strong>笔记</strong></a> ·
+  <a href="https://kakarotlab.pages.dev/daily/"><strong>AI 日报</strong></a>
 </p>
 
 <p align="center">
@@ -17,13 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kakarotlab.pages.dev/"><img src="./assets/social/website.svg" height="32" alt="Kakarot Lab" /></a>
-  <a href="https://space.bilibili.com/1710554433"><img src="./assets/social/bilibili.svg" height="32" alt="Bilibili" /></a>
-  <a href="https://www.zhihu.com/people/zhi-xian-yuan-yang-bu-xian-xian-84-78"><img src="./assets/social/zhihu.svg" height="32" alt="知乎" /></a>
-  <a href="https://juejin.cn/user/59799755827562"><img src="./assets/social/juejin.svg" height="32" alt="掘金" /></a>
-  <a href="https://blog.csdn.net/m0_75095618"><img src="./assets/social/csdn.svg" height="32" alt="CSDN" /></a>
-  <a href="https://x.com/zshuo666"><img src="./assets/social/x.svg" height="32" alt="X @zshuo666" /></a>
-  <a href="mailto:zshuo0828@gmail.com"><img src="./assets/social/email.svg" height="32" alt="Email" /></a>
+  <a href="#find-me-online--卡卡罗特学ai">在其他平台找到我 ↓</a> · <a href="mailto:zshuo0828@gmail.com">Email</a>
 </p>
 
 ---
@@ -35,12 +27,12 @@
 **使用指南**　[Agent Skills 中文指南](https://github.com/Zhangs-11/zs-skills/blob/main/README.zh-CN.md) · [AGY Clipboard 安装说明](https://github.com/Zhangs-11/agy-clipboard#安装与首次使用--installation)
 
 <p align="center">
-  <a href="https://github.com/Zhangs-11/codex-draft-inbox"><img src="./assets/cards/card-draft-inbox.svg" width="398" alt="Codex Draft Inbox" /></a>
-  <a href="https://github.com/Zhangs-11/agent-preview"><img src="./assets/cards/card-agent-preview.svg" width="398" alt="agent-preview" /></a>
-  <a href="https://github.com/Zhangs-11/zs-skills"><img src="./assets/cards/card-zs-skills.svg" width="398" alt="zs-skills" /></a>
-  <a href="https://github.com/Zhangs-11/agy-clipboard"><img src="./assets/cards/card-agy-clipboard.svg" width="398" alt="AGY Clipboard" /></a>
-  <a href="https://github.com/Zhangs-11/kakarot-index"><img src="./assets/cards/card-kakarot-index.svg" width="398" alt="Kakarot Index" /></a>
-  <a href="https://github.com/Zhangs-11/ai-daily-feishu"><img src="./assets/cards/card-ai-daily.svg" width="398" alt="AI Daily to Feishu" /></a>
+  <a href="https://github.com/Zhangs-11/codex-draft-inbox"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-draft-inbox.svg" width="398" alt="Codex Draft Inbox · 在菜单栏找回草稿，接着上次的会话写" /></a>
+  <a href="https://github.com/Zhangs-11/agent-preview"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-agent-preview.svg" width="398" alt="agent-preview · 把远程网页变成同事能点开的预览链接" /></a>
+  <a href="https://github.com/Zhangs-11/zs-skills"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-zs-skills.svg" width="398" alt="zs-skills · 把代码审查和故障排查写成可复用的技能" /></a>
+  <a href="https://github.com/Zhangs-11/agy-clipboard"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-agy-clipboard.svg" width="398" alt="AGY Clipboard · 让 Mac 截图能粘贴进远程 AGY 对话" /></a>
+  <a href="https://github.com/Zhangs-11/kakarot-index"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-kakarot-index.svg" width="398" alt="Kakarot Index · 动手做 15 个实验，再用 24 张闪卡自测" /></a>
+  <a href="https://github.com/Zhangs-11/ai-daily-feishu"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-ai-daily.svg" width="398" alt="AI Daily to Feishu · 每天早上接收简报，周一补齐周末动态" /></a>
 </p>
 
 <details>
@@ -72,7 +64,7 @@
 
 **服务器列出了 3 个工具，为什么模型只看见 2 个？** 取消勾选「查订单」，观察模型能看到的工具还剩几个。
 
-<a href="https://kakarotlab.pages.dev/labs/#lab-mcp"><img src="./assets/mcp-lab.svg" width="100%" alt="Open the MCP lab. The server lists three tools, the host allows two and the model picks one." /></a>
+<a href="https://kakarotlab.pages.dev/labs/#lab-mcp"><img src="https://kakarotlab.pages.dev/assets/profile/mcp-lab.svg" width="100%" alt="Open the MCP lab. The server lists three tools, the host allows two and the model picks one." /></a>
 
 <p align="center">
   <a href="https://kakarotlab.pages.dev/labs/#lab-mcp"><strong>试权限</strong></a>
@@ -91,7 +83,7 @@
 ## Tech Stack · 技术栈
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack: Codex, Claude Code, MCP, LangChain, RAG, Python, Go, Java, Spring Boot, Swift, PostgreSQL, MySQL, Redis, Docker, GitHub Actions" />
+  <img src="https://kakarotlab.pages.dev/assets/profile/tech-stack.svg" width="100%" alt="Tech Stack: Codex, Claude Code, MCP, LangChain, RAG, Python, Go, Java, Spring Boot, Swift, PostgreSQL, MySQL, Redis, Docker, GitHub Actions" />
 </p>
 
 <details>
@@ -116,20 +108,19 @@
       <h3>卡卡罗特学AI · From understanding AI to building with it</h3>
       <p>把日常 Agent 工程里反复踩过的坑写成中文笔记，再做成打开浏览器就能动手试的交互实验。欢迎在各平台搜索 <strong>卡卡罗特学AI</strong> 交流。</p>
       <p>
-        <img src="./assets/social/wechat.svg" height="32" alt="微信公众号 卡卡罗特学AI" />
-        <img src="./assets/social/xiaohongshu.svg" height="32" alt="小红书 卡卡罗特学AI" />
+        微信公众号 · 小红书　<strong>卡卡罗特学AI</strong>
       </p>
       <p>
-        <a href="https://space.bilibili.com/1710554433"><img src="./assets/social/bilibili.svg" height="32" alt="Bilibili" /></a>
-        <a href="https://www.zhihu.com/people/zhi-xian-yuan-yang-bu-xian-xian-84-78"><img src="./assets/social/zhihu.svg" height="32" alt="知乎" /></a>
-        <a href="https://juejin.cn/user/59799755827562"><img src="./assets/social/juejin.svg" height="32" alt="掘金" /></a>
-        <a href="https://blog.csdn.net/m0_75095618"><img src="./assets/social/csdn.svg" height="32" alt="CSDN" /></a>
-        <a href="https://x.com/zshuo666"><img src="./assets/social/x.svg" height="32" alt="X" /></a>
-        <a href="mailto:zshuo0828@gmail.com"><img src="./assets/social/email.svg" height="32" alt="Email" /></a>
+        <a href="https://space.bilibili.com/1710554433">Bilibili</a> ·
+        <a href="https://www.zhihu.com/people/zhi-xian-yuan-yang-bu-xian-xian-84-78">知乎</a> ·
+        <a href="https://juejin.cn/user/59799755827562">掘金</a> ·
+        <a href="https://blog.csdn.net/m0_75095618">CSDN</a> ·
+        <a href="https://x.com/zshuo666">X @zshuo666</a> ·
+        <a href="mailto:zshuo0828@gmail.com">Email</a>
       </p>
     </td>
     <td width="36%" align="center" valign="middle">
-      <img src="./assets/wechat-qr.jpg" width="185" alt="Kakarot 的个人微信二维码" /><br />
+      <a href="https://kakarotlab.pages.dev/#contact"><img src="https://kakarotlab.pages.dev/assets/wechat-qr.jpg" width="185" alt="打开网站查看个人微信二维码" /></a><br />
       <sub>扫码加个人微信 · 备注 GitHub</sub>
     </td>
   </tr>
