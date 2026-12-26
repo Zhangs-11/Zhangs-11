@@ -60,6 +60,14 @@
 
 ---
 
+## Merged Patch · 开源修复
+
+**为什么第 7 项到了 Word 里变成了第 1 项？**
+
+> 原稿接着上一页，从 **7、8** 开始。转成 Word 后，文字还在，编号却成了 **1、2**。我让 GenOffice 读取 ODT 列表样式里的起始值，再把它传给 Word 文档生成器。
+
+[切换修复前后](https://kakarotlab.pages.dev/#patch-heading) · [对照两个 Word 文件](https://kakarotlab.pages.dev/works/#genoffice) · [GenOffice PR #2733 ↗](https://github.com/genspark-ai/genoffice/pull/2733)
+
 ## Interactive Labs · 交互实验
 
 **服务器列出了 3 个工具，为什么模型只看见 2 个？** 取消勾选「查订单」，观察模型能看到的工具还剩几个。
@@ -87,13 +95,13 @@
 </p>
 
 <details>
-<summary><strong>How I work with Codex &amp; Claude Code · Plus one open-source bug I liked fixing</strong></summary>
+<summary><strong>How I work with Codex &amp; Claude Code</strong></summary>
 <br />
 
 - **Before building** — [Clarify the trade-off](https://github.com/Zhangs-11/zs-skills/tree/main/steelman-before-answer) and [look for evidence against the plan](https://github.com/Zhangs-11/zs-skills/tree/main/first-principles-adversarial-review).
 - **In a repository** — [Read existing code first](https://github.com/Zhangs-11/zs-skills/tree/main/project-aware-coding), [diagnose failures](https://github.com/Zhangs-11/zs-skills/tree/main/diagnose-and-explain) or [review a PR](https://github.com/Zhangs-11/zs-skills/tree/main/peer-pr-review).
 - **When learning & publishing** — [Deep research](https://github.com/Zhangs-11/zs-skills/tree/main/deep-research), [explain to master](https://github.com/Zhangs-11/zs-skills/tree/main/explain-to-master), [draft articles](https://github.com/Zhangs-11/zs-skills/tree/main/kakarot-writer) & [check WeChat drafts](https://github.com/Zhangs-11/zs-skills/tree/main/wechat-publisher).
-- **Favorite merged patch** — Fixed numbered lists starting at **7** resetting to **1** during ODT → DOCX conversion in [GenOffice PR #2733](https://github.com/genspark-ai/genoffice/pull/2733) ([side-by-side comparison ↗](https://kakarotlab.pages.dev/works/#genoffice)).
+- **Regression tests** — [GenOffice #2733](https://github.com/genspark-ai/genoffice/pull/2733/files) covers lists starting at 0 and 7, plus the default start for invalid input.
 - **About** — Graduated in 2026 and joined a major tech company through campus recruitment, now working full-time on AI Agents ([More about me ↗](https://kakarotlab.pages.dev/about/) · [Coding style quiz ↗](https://kakarotlab.pages.dev/coder-style/)).
 
 </details>
