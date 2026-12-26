@@ -62,14 +62,20 @@
 
 ## Interactive Labs · 交互实验
 
+**服务器列出了 3 个工具，为什么模型只看见 2 个？** 取消勾选「查订单」，观察模型能看到的工具还剩几个。
+
 <a href="https://kakarotlab.pages.dev/labs/#lab-mcp"><img src="./assets/mcp-lab.svg" width="100%" alt="Open the MCP lab. The server lists three tools, the host allows two and the model picks one." /></a>
 
 <p align="center">
-  <a href="https://kakarotlab.pages.dev/labs/#lab-mcp"><strong>Open MCP Lab ↗</strong></a>
+  <a href="https://kakarotlab.pages.dev/labs/#lab-mcp"><strong>试权限</strong></a>
+  → <a href="https://kakarotlab.pages.dev/blog/mcp/"><strong>读笔记</strong></a>
+  → <a href="https://kakarotlab.pages.dev/cards/?card=fc-vs-mcp#practice"><strong>翻牌自测</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://kakarotlab.pages.dev/labs/#lab-react-loop"><strong>ReAct Loop ↗</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://kakarotlab.pages.dev/labs/#lab-react-loop"><strong>Follow the ReAct Loop ↗</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://kakarotlab.pages.dev/map/"><strong>Start with Attention Map ↗</strong></a>
+  <a href="https://kakarotlab.pages.dev/map/"><strong>Learning Map ↗</strong></a>
 </p>
 
 ---
