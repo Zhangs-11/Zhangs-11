@@ -30,6 +30,10 @@
 
 ## Featured Projects · 代表作品
 
+**先看演示**　[恢复一段会话](https://kakarotlab.pages.dev/works/#inbox-recording) · [生成远程预览](https://kakarotlab.pages.dev/works/#preview) · [动手做实验](https://kakarotlab.pages.dev/labs/) · [读 AI 日报](https://kakarotlab.pages.dev/daily/)
+
+**使用指南**　[Agent Skills 中文指南](https://github.com/Zhangs-11/zs-skills/blob/main/README.zh-CN.md) · [AGY Clipboard 安装说明](https://github.com/Zhangs-11/agy-clipboard#安装与首次使用--installation)
+
 <p align="center">
   <a href="https://github.com/Zhangs-11/codex-draft-inbox"><img src="./assets/cards/card-draft-inbox.svg" width="398" alt="Codex Draft Inbox" /></a>
   <a href="https://github.com/Zhangs-11/agent-preview"><img src="./assets/cards/card-agent-preview.svg" width="398" alt="agent-preview" /></a>
