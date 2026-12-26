@@ -11,9 +11,9 @@
   <g transform="translate(374, 16)" fill="none" stroke="#B39DDB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
     <path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/>
   </g>
-  <text x="20" y="61" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="18.5" font-weight="800" fill="#FFF7DF">AI Daily → Feishu</text>
-  <text x="20" y="86" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="12.5" font-weight="500" fill="#E6DFC8">每天自动聚合 AI 行业热点并推送到飞书群</text>
-  <text x="20" y="106" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="400" fill="#9E9785">Scheduled morning AI briefing &amp; Monday digest</text>
+  <text x="20" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="24" font-weight="800" fill="#FFF7DF">AI Daily → Feishu</text>
+  <text x="20" y="85" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="17.5" font-weight="500" fill="#E6DFC8">每天早上接收简报，周一补齐周末动态</text>
+  <text x="20" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="15" font-weight="400" fill="#CBC4B1">Send the morning AI briefing to Feishu</text>
   <line x1="20" y1="120" x2="400" y2="120" stroke="#2D2A24" stroke-width="1"/>
   <text x="20" y="137" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="600" fill="#B39DDB">Read Daily ↗  ·  GitHub Repo</text>
   <text x="400" y="137" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="13" font-weight="700" fill="#B39DDB">→</text>
