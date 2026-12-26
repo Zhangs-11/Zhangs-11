@@ -30,32 +30,14 @@
 
 ## Featured Projects · 代表作品
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Zhangs-11/codex-draft-inbox"><img src="./assets/cards/card-draft-inbox.svg" width="100%" alt="Codex Draft Inbox" /></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Zhangs-11/agent-preview"><img src="./assets/cards/card-agent-preview.svg" width="100%" alt="agent-preview" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Zhangs-11/zs-skills"><img src="./assets/cards/card-zs-skills.svg" width="100%" alt="zs-skills" /></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Zhangs-11/agy-clipboard"><img src="./assets/cards/card-agy-clipboard.svg" width="100%" alt="AGY Clipboard" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Zhangs-11/kakarot-index"><img src="./assets/cards/card-kakarot-index.svg" width="100%" alt="Kakarot Index" /></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Zhangs-11/ai-daily-feishu"><img src="./assets/cards/card-ai-daily.svg" width="100%" alt="AI Daily to Feishu" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Zhangs-11/codex-draft-inbox"><img src="./assets/cards/card-draft-inbox.svg" width="398" alt="Codex Draft Inbox" /></a>
+  <a href="https://github.com/Zhangs-11/agent-preview"><img src="./assets/cards/card-agent-preview.svg" width="398" alt="agent-preview" /></a>
+  <a href="https://github.com/Zhangs-11/zs-skills"><img src="./assets/cards/card-zs-skills.svg" width="398" alt="zs-skills" /></a>
+  <a href="https://github.com/Zhangs-11/agy-clipboard"><img src="./assets/cards/card-agy-clipboard.svg" width="398" alt="AGY Clipboard" /></a>
+  <a href="https://github.com/Zhangs-11/kakarot-index"><img src="./assets/cards/card-kakarot-index.svg" width="398" alt="Kakarot Index" /></a>
+  <a href="https://github.com/Zhangs-11/ai-daily-feishu"><img src="./assets/cards/card-ai-daily.svg" width="398" alt="AI Daily to Feishu" /></a>
+</p>
 
 <details>
 <summary><strong>Daily Developer CLI Toolkit · 日常开发零依赖小工具（6 个公开仓库）</strong></summary>
