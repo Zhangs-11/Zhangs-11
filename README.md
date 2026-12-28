@@ -5,13 +5,15 @@
 <p align="center">
   <a href="https://kakarotlab.pages.dev/"><strong>Kakarot Lab</strong></a> ·
   <a href="https://kakarotlab.pages.dev/works/"><strong>作品</strong></a> ·
-  <a href="https://kakarotlab.pages.dev/labs/"><strong>实验室</strong></a> ·
-  <a href="https://kakarotlab.pages.dev/blog/"><strong>笔记</strong></a> ·
-  <a href="https://kakarotlab.pages.dev/daily/"><strong>AI 日报</strong></a>
+  <a href="https://kakarotlab.pages.dev/labs/"><strong>18 实验台</strong></a> ·
+  <a href="https://kakarotlab.pages.dev/cards/"><strong>62 闪卡</strong></a> ·
+  <a href="https://kakarotlab.pages.dev/algo/"><strong>Hot 100</strong></a> ·
+  <a href="https://kakarotlab.pages.dev/blog/"><strong>笔记</strong></a>
 </p>
 
 <p align="center">
-  <strong>Hi, I'm Kakarot</strong> — AI Agent developer building practical tools for <strong>Codex</strong>, <strong>Claude Code</strong> &amp; <strong>Antigravity</strong>, and writing in Chinese at <strong>卡卡罗特学AI</strong>.
+  <strong>Hi, I'm Kakarot</strong> — <strong>AI Agent &amp; Backend Engineer (Java / Go / Python)</strong>.<br />
+  Building enterprise AI agents, reliable tool execution, distributed backend services, and writing in Chinese at <strong>卡卡罗特学AI</strong>.
 </p>
 
 <p align="center">
@@ -22,25 +24,29 @@
 
 ## Featured Projects · 代表作品
 
-**先看演示**　[恢复一段会话](https://kakarotlab.pages.dev/works/#inbox-recording) · [生成远程预览](https://kakarotlab.pages.dev/works/#preview) · [动手做实验](https://kakarotlab.pages.dev/labs/) · [读 AI 日报](https://kakarotlab.pages.dev/daily/)
+**核心工程**　[Java 21 Spring AI 后端套件](https://github.com/Zhangs-11/spring-ai-agent-kit) · [Python Agent 安全护栏库](https://github.com/Zhangs-11/agent-guard) · [Go 远程预览网关](https://github.com/Zhangs-11/agent-preview) · [31 个 Agent Skills](https://github.com/Zhangs-11/zs-skills/blob/main/README.zh-CN.md)
 
-**使用指南**　[Agent Skills 中文指南](https://github.com/Zhangs-11/zs-skills/blob/main/README.zh-CN.md) · [AGY Clipboard 安装说明](https://github.com/Zhangs-11/agy-clipboard#安装与首次使用--installation)
+**先看演示**　[恢复一段会话](https://kakarotlab.pages.dev/works/#inbox-recording) · [动手做 18 个实验](https://kakarotlab.pages.dev/labs/) · [刷 62 张闪卡](https://kakarotlab.pages.dev/cards/) · [Hot 100 手撕 25 题](https://kakarotlab.pages.dev/algo/)
 
 <p align="center">
-  <a href="https://github.com/Zhangs-11/codex-draft-inbox"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-draft-inbox.svg" width="398" alt="Codex Draft Inbox · 在菜单栏找回草稿，接着上次的会话写" /></a>
+  <a href="https://github.com/Zhangs-11/spring-ai-agent-kit"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-spring-ai-agent-kit.svg" width="398" alt="spring-ai-agent-kit · Java 21 + Spring Boot 3.5 + Spring AI 工具授权、Redis Lua 锁、409 分节合并与 SSE 取消" /></a>
+  <a href="https://github.com/Zhangs-11/agent-guard"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-agent-guard.svg" width="398" alt="agent-guard · 零依赖 Python Agent 运行时护栏：ReAct 熔断、MCP 权限、SQLite 幂等与防 SSRF 探针" /></a>
   <a href="https://github.com/Zhangs-11/agent-preview"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-agent-preview.svg" width="398" alt="agent-preview · 把远程网页变成同事能点开的预览链接" /></a>
-  <a href="https://github.com/Zhangs-11/zs-skills"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-zs-skills.svg" width="398" alt="zs-skills · 把代码审查和故障排查写成可复用的技能" /></a>
-  <a href="https://github.com/Zhangs-11/agy-clipboard"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-agy-clipboard.svg" width="398" alt="AGY Clipboard · 让 Mac 截图能粘贴进远程 AGY 对话" /></a>
-  <a href="https://github.com/Zhangs-11/kakarot-index"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-kakarot-index.svg" width="398" alt="Kakarot Index · 动手做 15 个实验，再用 24 张闪卡自测" /></a>
-  <a href="https://github.com/Zhangs-11/ai-daily-feishu"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-ai-daily.svg" width="398" alt="AI Daily to Feishu · 每天早上接收简报，周一补齐周末动态" /></a>
+  <a href="https://github.com/Zhangs-11/codex-draft-inbox"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-draft-inbox.svg" width="398" alt="Codex Draft Inbox · 在菜单栏找回草稿，接着上次的会话写" /></a>
+  <a href="https://github.com/Zhangs-11/zs-skills"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-zs-skills.svg" width="398" alt="zs-skills · 31 个可复用 Agent Skills，覆盖工程开发、代码审查、评测与面试演练" /></a>
+  <a href="https://github.com/Zhangs-11/kakarot-index"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-kakarot-index.svg" width="398" alt="Kakarot Index · 18 台交互实验、62 张 3D 面试闪卡与 25 题 Hot 100 手撕速查" /></a>
 </p>
 
 <details>
-<summary><strong>Daily Developer CLI Toolkit · 日常开发零依赖小工具（6 个公开仓库）</strong></summary>
+<summary><strong>Daily Developer CLI Toolkit · 日常开发效率小工具（10 个公开仓库）</strong></summary>
 <br />
 
 | Tool | What it solves | Stack |
 | --- | --- | --- |
+| **[agy-clipboard](https://github.com/Zhangs-11/agy-clipboard)** | Fix macOS copy/cut/paste & screenshot paste in Antigravity (local & Remote SSH) | `Swift` · macOS |
+| **[agy-manager](https://github.com/Zhangs-11/agy-manager)** | Terminal multi-account manager for Antigravity, Codex & Claude Code with Fernet encryption & SSH sync | `Python` · Encrypted |
+| **[mac-hotkey-refresh](https://github.com/Zhangs-11/mac-hotkey-refresh)** | Keep Raycast & macOS menu bar global hotkeys responsive with an idle-aware launchd refresher | `Python` · macOS |
+| **[ai-daily-feishu](https://github.com/Zhangs-11/ai-daily-feishu)** | Daily AI briefing collector & Feishu bot via GitHub Actions | `Python` · Actions |
 | **[git-safe-clean](https://github.com/Zhangs-11/git-safe-clean)** | Audit Git worktrees for unpushed commits, stashes & ignored files before cleanup（清理前只读检查本地独有代码） | `Python` · Read-only |
 | **[codex-usage-inspector](https://github.com/Zhangs-11/codex-usage-inspector)** | Inspect local Codex CLI token usage & cache hit rate by day, model, project & session | `Python` · Local |
 | **[ssh-clipboard-doctor](https://github.com/Zhangs-11/ssh-clipboard-doctor)** | Diagnose clipboard & OSC 52 / X11 / Wayland / tmux issues across macOS, Linux, WSL & SSH | `Python` · Doctor |
@@ -73,7 +79,13 @@
 </p>
 
 <p align="center">
-  <a href="https://kakarotlab.pages.dev/labs/#lab-react-loop"><strong>ReAct Loop ↗</strong></a>
+  <a href="https://kakarotlab.pages.dev/labs/#lab-http-stream"><strong>HTTP/1→3 &amp; SSE ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://kakarotlab.pages.dev/labs/#lab-redis-lock"><strong>Redis Lock &amp; Cache ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://kakarotlab.pages.dev/labs/#lab-db-lock"><strong>MVCC &amp; PG Lock ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://kakarotlab.pages.dev/algo/"><strong>Hot 100 (25) ↗</strong></a>
   &nbsp; · &nbsp;
   <a href="https://kakarotlab.pages.dev/map/"><strong>Learning Map ↗</strong></a>
 </p>
@@ -93,8 +105,9 @@
 - **Before building** — [Clarify the trade-off](https://github.com/Zhangs-11/zs-skills/tree/main/steelman-before-answer) and [look for evidence against the plan](https://github.com/Zhangs-11/zs-skills/tree/main/first-principles-adversarial-review).
 - **In a repository** — [Read existing code first](https://github.com/Zhangs-11/zs-skills/tree/main/project-aware-coding), [diagnose failures](https://github.com/Zhangs-11/zs-skills/tree/main/diagnose-and-explain) or [review a PR](https://github.com/Zhangs-11/zs-skills/tree/main/peer-pr-review).
 - **When learning & publishing** — [Deep research](https://github.com/Zhangs-11/zs-skills/tree/main/deep-research), [explain to master](https://github.com/Zhangs-11/zs-skills/tree/main/explain-to-master), [draft articles](https://github.com/Zhangs-11/zs-skills/tree/main/kakarot-writer) & [check WeChat drafts](https://github.com/Zhangs-11/zs-skills/tree/main/wechat-publisher).
+- **Evaluating & interviewing** — [Layered Agent Eval Harness](https://github.com/Zhangs-11/zs-skills/tree/main/agent-eval-harness) and [evidence-grounded Interview Drill](https://github.com/Zhangs-11/zs-skills/tree/main/interview-drill).
 - **Regression tests** — [GenOffice #2733](https://github.com/genspark-ai/genoffice/pull/2733/files) covers lists starting at 0 and 7, plus the default start for invalid input.
-- **About** — Graduated in 2026 and joined a major tech company through campus recruitment, now working full-time on AI Agents ([More about me ↗](https://kakarotlab.pages.dev/about/) · [Coding style quiz ↗](https://kakarotlab.pages.dev/coder-style/)).
+- **About** — 2026 SE graduate, working full-time on enterprise AI Agents &amp; backend engineering ([More about me ↗](https://kakarotlab.pages.dev/about/) · [Coding style quiz ↗](https://kakarotlab.pages.dev/coder-style/)).
 
 </details>
 
