@@ -24,6 +24,23 @@
 
 ## Featured Projects · 代表作品
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Zhangs-11/agent-replay"><img src="https://raw.githubusercontent.com/Zhangs-11/agent-replay/main/preview.png" alt="Agent Replay · 离线会话回放" width="100%"></a>
+      <h3><a href="https://github.com/Zhangs-11/agent-replay">Agent Replay</a></h3>
+      <p>一次编程任务，时间花在哪儿了？用浏览器打开本地 JSONL，沿着时间线查看 Codex 和 Claude Code 的工具调用、耗时和用量。</p>
+      <sub>Offline session replay · JavaScript</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Zhangs-11/live-agent"><img src="https://raw.githubusercontent.com/Zhangs-11/live-agent/main/preview.png" alt="Live Agent · 虚拟主播与控制面板" width="100%"></a>
+      <h3><a href="https://github.com/Zhangs-11/live-agent">Live Agent</a></h3>
+      <p>主播说到一半，弹幕来了。打开本地舞台，输入一段话，再发送一条弹幕，观察它怎样接话、合并礼物并回到原话题。</p>
+      <sub>Interruptible speech · Python · Web Speech API</sub>
+    </td>
+  </tr>
+</table>
+
 **核心工程**　[Java 21 Spring AI 后端套件](https://github.com/Zhangs-11/spring-ai-agent-kit) · [Python Agent 安全护栏库](https://github.com/Zhangs-11/agent-guard) · [Go 远程预览网关](https://github.com/Zhangs-11/agent-preview) · [31 个 Agent Skills](https://github.com/Zhangs-11/zs-skills/blob/main/README.zh-CN.md)
 
 **先看演示**　[恢复一段会话](https://kakarotlab.pages.dev/works/#inbox-recording) · [动手做 18 个实验](https://kakarotlab.pages.dev/labs/) · [刷 62 张闪卡](https://kakarotlab.pages.dev/cards/) · [Hot 100 手撕 25 题](https://kakarotlab.pages.dev/algo/)
