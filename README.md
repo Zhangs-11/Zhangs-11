@@ -65,6 +65,7 @@
 | 公众号稿件发布前还要查什么？ | [wechat-draft-toolkit](https://github.com/Zhangs-11/wechat-draft-toolkit) 检查 HTML 里的图片、链接、占位文字和敏感信息，并比较两版稿件。 |
 | 想用短视频做一张实况照片？ | 在 macOS 上运行 [video-to-live-photo](https://github.com/Zhangs-11/video-to-live-photo)，生成并校验配对的 JPEG 和 MOV。 |
 | 想直接在浏览器里试用？ | 用 [knowledge-diagnosis](https://github.com/Zhangs-11/knowledge-diagnosis) 追溯代数错题，或用 [ai-resume-builder](https://github.com/Zhangs-11/ai-resume-builder) 编辑简历并打印成 PDF。 |
+| 两个人同时预订最后一本书，库存怎么办？ | [campus-book-market](https://github.com/Zhangs-11/campus-book-market) 展示从回收入库到预订、取消和交付的流程，包含并发预订测试。 |
 
 <details>
 <summary><strong>Daily Developer CLI Toolkit · 日常开发效率小工具（10 个公开仓库）</strong></summary>
