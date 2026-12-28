@@ -17,29 +17,12 @@
 </p>
 
 <p align="center">
-  <a href="#featured-projects--代表作品">Projects · 代表作品</a> · <a href="#interactive-labs--交互实验">Labs · 交互实验</a>
+  <a href="#featured-projects--代表作品">Projects · 代表作品</a> · <a href="#agent-observability--eval--智能体可观测与评测">Observability &amp; Eval</a> · <a href="#interactive-labs--交互实验">Labs · 交互实验</a>
 </p>
 
 ---
 
 ## Featured Projects · 代表作品
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Zhangs-11/agent-replay"><img src="https://raw.githubusercontent.com/Zhangs-11/agent-replay/main/preview.png" alt="Agent Replay · 离线会话回放" width="100%"></a>
-      <h3><a href="https://github.com/Zhangs-11/agent-replay">Agent Replay</a></h3>
-      <p>一次编程任务，时间花在哪儿了？用浏览器打开本地 JSONL，沿着时间线查看 Codex 和 Claude Code 的工具调用、耗时和用量。</p>
-      <sub>Offline session replay · JavaScript</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Zhangs-11/live-agent"><img src="https://raw.githubusercontent.com/Zhangs-11/live-agent/main/preview.png" alt="Live Agent · 虚拟主播与控制面板" width="100%"></a>
-      <h3><a href="https://github.com/Zhangs-11/live-agent">Live Agent</a></h3>
-      <p>主播说到一半，弹幕来了。打开本地舞台，输入一段话，再发送一条弹幕，观察它怎样接话、合并礼物并回到原话题。</p>
-      <sub>Interruptible speech · Python · Web Speech API</sub>
-    </td>
-  </tr>
-</table>
 
 **核心工程**　[Java 21 Spring AI 后端套件](https://github.com/Zhangs-11/spring-ai-agent-kit) · [Python Agent 安全护栏库](https://github.com/Zhangs-11/agent-guard) · [Go 远程预览网关](https://github.com/Zhangs-11/agent-preview) · [31 个 Agent Skills](https://github.com/Zhangs-11/zs-skills/blob/main/README.zh-CN.md)
 
@@ -54,18 +37,24 @@
   <a href="https://github.com/Zhangs-11/kakarot-index"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-kakarot-index.svg" width="398" alt="Kakarot Index · 18 台交互实验、62 张 3D 面试闪卡与 25 题 Hot 100 手撕速查" /></a>
 </p>
 
-## From a question to a tool · 按场景找项目
+---
 
-| 我想做什么 | 可以从这里开始 |
-| --- | --- |
-| 调整 Agent 指令后，怎么比较两次运行？ | 用 [agent-rules-linter](https://github.com/Zhangs-11/agent-rules-linter) 检查规则文件，再用 [agent-eval-lab](https://github.com/Zhangs-11/agent-eval-lab) 比较工具失败率、耗时和 Token 用量。 |
-| 换了编程助手，怎么查找以前的决定？ | 用 [agent-memory-migrator](https://github.com/Zhangs-11/agent-memory-migrator) 将选中的会话整理为本地 Markdown，按项目检索并回到原始行号。 |
-| 远程开发遇到问题，从哪里查起？ | 用 [remote-dev-doctor](https://github.com/Zhangs-11/remote-dev-doctor) 检查本机 SSH、tmux、终端和剪贴板支持。 |
-| 配音拼接处有杂音，怎么定位？ | 用 [tts-audio-doctor](https://github.com/Zhangs-11/tts-audio-doctor) 检查段首，再用 [story-video-checker](https://github.com/Zhangs-11/story-video-checker) 检查成片黑屏、静音和字幕时间。 |
-| 公众号稿件发布前还要查什么？ | [wechat-draft-toolkit](https://github.com/Zhangs-11/wechat-draft-toolkit) 检查 HTML 里的图片、链接、占位文字和敏感信息，并比较两版稿件。 |
-| 想用短视频做一张实况照片？ | 在 macOS 上运行 [video-to-live-photo](https://github.com/Zhangs-11/video-to-live-photo)，生成并校验配对的 JPEG 和 MOV。 |
-| 想直接在浏览器里试用？ | 用 [knowledge-diagnosis](https://github.com/Zhangs-11/knowledge-diagnosis) 追溯代数错题，或用 [ai-resume-builder](https://github.com/Zhangs-11/ai-resume-builder) 编辑简历并打印成 PDF。 |
-| 两个人同时预订最后一本书，库存怎么办？ | [campus-book-market](https://github.com/Zhangs-11/campus-book-market) 展示从回收入库到预订、取消和交付的流程，包含并发预订测试。 |
+## Agent Observability & Eval · 智能体可观测与评测
+
+<table>
+  <tr>
+    <td width="52%" valign="middle">
+      <a href="https://github.com/Zhangs-11/agent-replay"><img src="https://raw.githubusercontent.com/Zhangs-11/agent-replay/main/preview.png" alt="Agent Replay · 离线会话回放" width="100%"></a>
+    </td>
+    <td width="48%" valign="top">
+      <h3><a href="https://github.com/Zhangs-11/agent-replay">agent-replay</a></h3>
+      <p>单文件离线 <strong>Codex / Claude Code</strong> JSONL 会话回放器。沿时间线配对工具调用与耗时（均值 / P95）、定位失败调用并汇总 Token / 缓存命中率，严格 <code>default-src 'none'</code> CSP 零外联。</p>
+      <hr />
+      <p><strong><a href="https://github.com/Zhangs-11/agent-eval-lab">agent-eval-lab</a></strong> — 零依赖 Python 离线轨迹评测：对比两批 Codex JSONL 的工具失败率、重复重试、P50/P90 耗时、缓存命中率与外部判定矩阵，输出隐私安全的自包含 HTML 报告。</p>
+      <p><strong><a href="https://github.com/Zhangs-11/agent-rules-linter">agent-rules-linter</a></strong> — 基于 CommonMark AST 与 PyYAML 的 <code>AGENTS.md</code> / <code>CLAUDE.md</code> / <code>SKILL.md</code> 静态检查器，拦截断链、重复段落、上下文膨胀与元数据错误。</p>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary><strong>Daily Developer CLI Toolkit · 日常开发效率小工具（10 个公开仓库）</strong></summary>
