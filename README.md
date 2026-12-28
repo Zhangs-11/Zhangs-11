@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="#find-me-online--卡卡罗特学ai">在其他平台找到我 ↓</a> · <a href="mailto:zshuo0828@gmail.com">Email</a>
+  <a href="#featured-projects--代表作品">Projects · 代表作品</a> · <a href="#interactive-labs--交互实验">Labs · 交互实验</a>
 </p>
 
 ---
@@ -107,34 +107,12 @@
 - **When learning & publishing** — [Deep research](https://github.com/Zhangs-11/zs-skills/tree/main/deep-research), [explain to master](https://github.com/Zhangs-11/zs-skills/tree/main/explain-to-master), [draft articles](https://github.com/Zhangs-11/zs-skills/tree/main/kakarot-writer) & [check WeChat drafts](https://github.com/Zhangs-11/zs-skills/tree/main/wechat-publisher).
 - **Evaluating & interviewing** — [Layered Agent Eval Harness](https://github.com/Zhangs-11/zs-skills/tree/main/agent-eval-harness) and [evidence-grounded Interview Drill](https://github.com/Zhangs-11/zs-skills/tree/main/interview-drill).
 - **Regression tests** — [GenOffice #2733](https://github.com/genspark-ai/genoffice/pull/2733/files) covers lists starting at 0 and 7, plus the default start for invalid input.
-- **About** — 2026 SE graduate, working full-time on enterprise AI Agents &amp; backend engineering ([More about me ↗](https://kakarotlab.pages.dev/about/) · [Coding style quiz ↗](https://kakarotlab.pages.dev/coder-style/)).
+- **More to explore** — [Coding style quiz ↗](https://kakarotlab.pages.dev/coder-style/).
 
 </details>
 
 ---
 
-## Find Me Online · 卡卡罗特学AI
+## Notes · 卡卡罗特学AI
 
-<table>
-  <tr>
-    <td width="64%" valign="middle">
-      <h3>卡卡罗特学AI · From understanding AI to building with it</h3>
-      <p>把日常 Agent 工程里反复踩过的坑写成中文笔记，再做成打开浏览器就能动手试的交互实验。欢迎在各平台搜索 <strong>卡卡罗特学AI</strong> 交流。</p>
-      <p>
-        微信公众号 · 小红书　<strong>卡卡罗特学AI</strong>
-      </p>
-      <p>
-        <a href="https://space.bilibili.com/1710554433">Bilibili</a> ·
-        <a href="https://www.zhihu.com/people/zhi-xian-yuan-yang-bu-xian-xian-84-78">知乎</a> ·
-        <a href="https://juejin.cn/user/59799755827562">掘金</a> ·
-        <a href="https://blog.csdn.net/m0_75095618">CSDN</a> ·
-        <a href="https://x.com/zshuo666">X @zshuo666</a> ·
-        <a href="mailto:zshuo0828@gmail.com">Email</a>
-      </p>
-    </td>
-    <td width="36%" align="center" valign="middle">
-      <a href="https://kakarotlab.pages.dev/#contact"><img src="https://kakarotlab.pages.dev/assets/wechat-qr.jpg" width="185" alt="打开网站查看个人微信二维码" /></a><br />
-      <sub>扫码加个人微信 · 备注 GitHub</sub>
-    </td>
-  </tr>
-</table>
+我把开发 Agent 时碰到的问题写成[中文笔记](https://kakarotlab.pages.dev/blog/)，再做成[浏览器里的交互实验](https://kakarotlab.pages.dev/labs/)。欢迎在对应仓库的 Issues 里讨论可复现的问题。请用最小示例，避免贴出密钥、私人对话或完整日志。
