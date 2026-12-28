@@ -54,6 +54,13 @@
   <a href="https://github.com/Zhangs-11/kakarot-index"><img src="https://kakarotlab.pages.dev/assets/profile/cards/card-kakarot-index.svg" width="398" alt="Kakarot Index · 18 台交互实验、62 张 3D 面试闪卡与 25 题 Hot 100 手撕速查" /></a>
 </p>
 
+## From a question to a tool · 按场景找项目
+
+| 我想做什么 | 可以从这里开始 |
+| --- | --- |
+| 调整 Agent 指令后，怎么比较两次运行？ | 用 [agent-rules-linter](https://github.com/Zhangs-11/agent-rules-linter) 检查规则文件，再用 [agent-eval-lab](https://github.com/Zhangs-11/agent-eval-lab) 比较工具失败率、耗时和 Token 用量。 |
+| 远程开发遇到问题，从哪里查起？ | 用 [remote-dev-doctor](https://github.com/Zhangs-11/remote-dev-doctor) 检查本机 SSH、tmux、终端和剪贴板支持。 |
+
 <details>
 <summary><strong>Daily Developer CLI Toolkit · 日常开发效率小工具（10 个公开仓库）</strong></summary>
 <br />
