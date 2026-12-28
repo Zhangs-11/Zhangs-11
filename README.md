@@ -60,6 +60,8 @@
 | --- | --- |
 | 调整 Agent 指令后，怎么比较两次运行？ | 用 [agent-rules-linter](https://github.com/Zhangs-11/agent-rules-linter) 检查规则文件，再用 [agent-eval-lab](https://github.com/Zhangs-11/agent-eval-lab) 比较工具失败率、耗时和 Token 用量。 |
 | 远程开发遇到问题，从哪里查起？ | 用 [remote-dev-doctor](https://github.com/Zhangs-11/remote-dev-doctor) 检查本机 SSH、tmux、终端和剪贴板支持。 |
+| 配音拼接处有杂音，怎么定位？ | 用 [tts-audio-doctor](https://github.com/Zhangs-11/tts-audio-doctor) 检查段首，再用 [story-video-checker](https://github.com/Zhangs-11/story-video-checker) 检查成片黑屏、静音和字幕时间。 |
+| 想用短视频做一张实况照片？ | 在 macOS 上运行 [video-to-live-photo](https://github.com/Zhangs-11/video-to-live-photo)，生成并校验配对的 JPEG 和 MOV。 |
 
 <details>
 <summary><strong>Daily Developer CLI Toolkit · 日常开发效率小工具（10 个公开仓库）</strong></summary>
