@@ -57,7 +57,7 @@
 </table>
 
 <details>
-<summary><strong>Daily Developer CLI Toolkit · 日常开发效率小工具（10 个公开仓库）</strong></summary>
+<summary><strong>Daily Developer CLI Toolkit · 日常开发效率小工具（11 个公开仓库）</strong></summary>
 <br />
 
 | Tool | What it solves | Stack |
@@ -72,6 +72,7 @@
 | **[tmux-janitor](https://github.com/Zhangs-11/tmux-janitor)** | Spot idle tmux sessions and explain why active jobs are kept without killing anything | `Python` · Read-only |
 | **[agent-session-backup](https://github.com/Zhangs-11/agent-session-backup)** | Local SHA-256 deduplicated snapshots, diffs & restores for Codex / Claude Code JSONL sessions | `Python` · Backup |
 | **[mac-duplicate-finder](https://github.com/Zhangs-11/mac-duplicate-finder)** | Two-stage SHA-256 duplicate finder & macOS Finder ZIP extraction verifier | `Python` · Read-only |
+| **[mac-space-keeper](https://github.com/Zhangs-11/mac-space-keeper)** | Local macOS disk and memory monitoring with scheduled cache maintenance（macOS 磁盘与内存监测、定时缓存清理） | `Python` · macOS |
 
 </details>
 
