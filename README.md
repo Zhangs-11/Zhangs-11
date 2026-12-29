@@ -77,13 +77,12 @@
 
 ---
 
-## Merged Patch · 开源修复
+## Merged Patches · 开源修复
 
-**为什么第 7 项到了 Word 里变成了第 1 项？**
-
-> 原稿接着上一页，从 **7、8** 开始。转成 Word 后，文字还在，编号却成了 **1、2**。我让 GenOffice 读取 ODT 列表样式里的起始值，再把它传给 Word 文档生成器。
-
-[切换修复前后](https://kakarotlab.pages.dev/#patch-heading) · [对照两个 Word 文件](https://kakarotlab.pages.dev/works/#genoffice) · [GenOffice PR #2733 ↗](https://github.com/genspark-ai/genoffice/pull/2733)
+- **[alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba)（11k+ ★）**
+  - **[PR #5373](https://github.com/alibaba/spring-ai-alibaba/pull/5373)** — 修复 MCP 工具发现自死锁、`HashMap` 并发竞态与 SSE 客户端泄漏（`MERGED`）。
+  - **[PR #5376](https://github.com/alibaba/spring-ai-alibaba/pull/5376)** — 修复 A2A 流式需求驱动背压（`Flux.create`）、HttpClient 5 超时、keep-alive `[DONE]` 挂死、取消中断及 `AsyncGeneratorQueue` 终态信号（`MERGED`）。
+- **[genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)（12k+ ★，58 PRs merged）** — 为什么第 7 项到了 Word 里变成了第 1 项？我让 GenOffice 读取 ODT 列表样式里的起始值再传给 Word 生成器：[切换修复前后](https://kakarotlab.pages.dev/#patch-heading) · [对照两个 Word 文件](https://kakarotlab.pages.dev/works/#genoffice) · [GenOffice PR #2733 ↗](https://github.com/genspark-ai/genoffice/pull/2733)
 
 ## Interactive Labs · 交互实验
 
