@@ -114,7 +114,7 @@
 ## Tech Stack · 技术栈
 
 <p align="center">
-  <img src="https://kakarotlab.pages.dev/assets/profile/tech-stack.svg" width="100%" alt="Tech Stack: Codex, Claude Code, MCP, LangChain, RAG, Python, Go, Java, Spring Boot, Swift, PostgreSQL, MySQL, Redis, Docker, GitHub Actions" />
+  <img src="https://kakarotlab.pages.dev/assets/profile/tech-stack.svg" width="100%" alt="Tech Stack: Spring AI, MCP, Claude Code, Codex, LangGraph, RAG, Java, Go, Python, Spring Boot, TypeScript, PostgreSQL, MySQL, K8s, Redis, Docker, GitHub Actions" />
 </p>
 
 <details>
